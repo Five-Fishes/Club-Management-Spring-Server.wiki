@@ -35,12 +35,16 @@ Create a schema with name **clubmanagement**
 ## Run Application via Terminal
 `mvnw`
 
-## Setup Configuration For Build and Run (Intellij based)
-This is to make the running of application with one click
+## Setup Configuration For Build and Run (Optional)
+This is to make the running of application with one click in Intellij
 ### Package the repo
 `mvn package`
 
 ### Create a JAR Application Configuration
-* Select the Path to JAR
+* Select the Path to JAR with the jar file create in target directory
 * Add Maven Goal Before launch
 `package -DskipTests`
+
+### Run the Application
+* Select the configuration
+* Click on **Run** button
