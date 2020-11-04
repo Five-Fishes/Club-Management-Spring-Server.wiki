@@ -26,11 +26,13 @@ In Configuration Tab:<br>
 * Search for tests: In whole project
 * Before Launch:
   * Add RunMavenGoal with command `clean` before build
+
 In Code Coverage tab:<br>
-Add packages and classes to record coverage:<br>
-* web
-* service
-*repository
+* Add packages and classes to record coverage:<br>
+  * web
+  * service
+  * repository
+
 
 ### Run the Application
 * Select the configuration
