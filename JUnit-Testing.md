@@ -21,9 +21,12 @@ This is to make the testing of application done with one click in Intellij
 
 ### Create JUnit Configuration
 In Configuration Tab:<br>
-* Test kind: All in package
-* Package: com.thirdcc.webapp
-* Search for tests: In whole project
+* Test kind:
+  * All in package
+* Package:
+  * com.thirdcc.webapp
+* Search for tests: 
+  * In whole project
 * Before Launch:
   * Add RunMavenGoal with command `clean` before build
 * Shorten Command Line:
